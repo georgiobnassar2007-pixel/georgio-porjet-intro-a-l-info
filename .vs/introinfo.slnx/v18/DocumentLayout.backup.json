@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Georgio\\source\\repos\\introinfo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{754CDF2C-CA10-0A16-60D1-9BB50DE20C09}|introinfo\\introinfo.csproj|c:\\users\\georgio\\source\\repos\\introinfo\\introinfo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{754CDF2C-CA10-0A16-60D1-9BB50DE20C09}|introinfo\\introinfo.csproj|solutionrelative:introinfo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Georgio\\source\\repos\\introinfo\\introinfo\\Program.cs",
+              "RelativeDocumentMoniker": "introinfo\\Program.cs",
+              "ToolTip": "C:\\Users\\Georgio\\source\\repos\\introinfo\\introinfo\\Program.cs",
+              "RelativeToolTip": "introinfo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:51:33.758Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

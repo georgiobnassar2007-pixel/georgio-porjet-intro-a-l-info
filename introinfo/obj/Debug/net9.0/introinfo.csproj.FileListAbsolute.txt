@@ -1,0 +1,14 @@
+C:\Users\Georgio\source\repos\introinfo\introinfo\bin\Debug\net9.0\introinfo.exe
+C:\Users\Georgio\source\repos\introinfo\introinfo\bin\Debug\net9.0\introinfo.deps.json
+C:\Users\Georgio\source\repos\introinfo\introinfo\bin\Debug\net9.0\introinfo.runtimeconfig.json
+C:\Users\Georgio\source\repos\introinfo\introinfo\bin\Debug\net9.0\introinfo.dll
+C:\Users\Georgio\source\repos\introinfo\introinfo\bin\Debug\net9.0\introinfo.pdb
+C:\Users\Georgio\source\repos\introinfo\introinfo\obj\Debug\net9.0\introinfo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Georgio\source\repos\introinfo\introinfo\obj\Debug\net9.0\introinfo.AssemblyInfoInputs.cache
+C:\Users\Georgio\source\repos\introinfo\introinfo\obj\Debug\net9.0\introinfo.AssemblyInfo.cs
+C:\Users\Georgio\source\repos\introinfo\introinfo\obj\Debug\net9.0\introinfo.csproj.CoreCompileInputs.cache
+C:\Users\Georgio\source\repos\introinfo\introinfo\obj\Debug\net9.0\introinfo.dll
+C:\Users\Georgio\source\repos\introinfo\introinfo\obj\Debug\net9.0\refint\introinfo.dll
+C:\Users\Georgio\source\repos\introinfo\introinfo\obj\Debug\net9.0\introinfo.pdb
+C:\Users\Georgio\source\repos\introinfo\introinfo\obj\Debug\net9.0\introinfo.genruntimeconfig.cache
+C:\Users\Georgio\source\repos\introinfo\introinfo\obj\Debug\net9.0\ref\introinfo.dll
